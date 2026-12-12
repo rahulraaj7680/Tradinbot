@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/live_predictions.json
+data/paper_trades.json
+frontend/node_modules/
+frontend/dist/
+.DS_Store

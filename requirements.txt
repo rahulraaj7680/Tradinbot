@@ -1,0 +1,24 @@
+# Core
+numpy>=1.24.0
+pandas>=2.1.0
+
+# RL / Gym
+gymnasium>=0.29.0
+
+# RL algorithms (PPO etc.)
+stable-baselines3>=2.0.0
+torch>=2.1.0
+
+# Optional / utilities
+matplotlib>=3.8.0
+seaborn>=0.12.2
+
+# API & Live Market Ingestion
+flask
+flask-cors
+requests>=2.31.0
+websocket-client>=1.7.0
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=8.0.0
